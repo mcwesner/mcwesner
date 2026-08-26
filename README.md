@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hello my name is Michael Wesner, I am a computer engineering major.
+# Two projects that I enjoyed working on were Game Jam A and Game Jam B during a game creation class.
 
 <!--
 **mcwesner/mcwesner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
